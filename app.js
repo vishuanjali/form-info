@@ -38,6 +38,10 @@ app.post("/login", upload.single("photo"), (req, res) => {
         photo: photoPath
     });
 });
+app.get("/demo", (req, res) => {
+  res.send("Demo Feature Working");
+});
+
 
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
